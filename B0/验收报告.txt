@@ -1,0 +1,16 @@
+需要 43 张，可用 42 张，缺口 1 张（其中必须 0 张）
+
+错误 0：
+
+提醒 9：
+E10-04-R03 images/C10/E10-04-R03_burgess-shale-phyllopod-bed.jpg：2048×1128，低于最低 3000×1200
+E10-05-F04 images/C10/E10-05-F04_olenoides-serratus-antennae.jpg：1114×1150，低于最低 1800 长边
+E10-06-F02 images/C10/E10-06-F02_anomalocaris-canadensis-complete.jpg：2820×4010，低于最低 3000×1200
+E10-07-F01 images/C10/E10-07-F01_hurdia-victoria.jpg：1648×1238，低于最低 1800 长边
+E10-09-D03 images/C10/E10-09-D03_hallucigenia-old-reconstruction.png：608×413，低于最低 1800 长边
+E10-10-F04 images/C10/E10-10-F04_siphusauctum-gregarium.png：2615×1989，低于最低 1400×2000
+E10-11-F04 images/C10/E10-11-F04_eldonia-ludwigi.jpg：1799×1199，低于最低 1800 长边
+E10-13-F01 images/C10/E10-13-F01_qingjiang-isoxys-minor-brooding.jpg：1772×1634，低于最低 1800 长边
+E10-13-F01 images/C10/E10-13-F01_qingjiang-isoxys-minor-softparts.jpg：1677×1455，低于最低 1800 长边
+
+必须但仍缺：

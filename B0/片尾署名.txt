@@ -1,0 +1,48 @@
+E10-01-M01  寒武纪古地理图 — Christopher R. Scotese, Christian Vérard, Landon Burgener, Reece P. Elling, Ádám T. Kocsis，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_510_Ma.png
+E10-01-P02  光秃的陆地景观 — Alfonso Davila - NASA，Public domain，https://commons.wikimedia.org/wiki/File:Beacon_Valley.jpg
+E10-02-F01  三分锯形迹 — Duncan McIlroy，CC BY 4.0，https://www.mdpi.com/2075-1729/12/2/136
+E10-02-F01  三分锯形迹 — Martin Smith，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:T_pedum_at_base_of_Cambrian.jpg
+E10-03-F01  小壳化石组合 — Yazhou Hu, Lars E. Holmer, Yue Liang, Xiaolin Duan, Zhifei Zhang，CC BY 4.0，https://www.mdpi.com/2075-163X/11/10/1104
+E10-03-F02  古杯动物 — Qfl247，CC BY-SA 3.0，https://commons.wikimedia.org/wiki/File:Archeocyathids.JPG
+E10-03-F02  古杯动物 — Paconfuncio，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Archaeocyatha_C%C3%B3rdoba_7.jpg
+E10-03-F03  哈氏虫 — Martin R. Smith，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Halkieria_SMX24926.1.jpg
+E10-04-P01  澄江帽天山 — Martin Smith，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Maotianshan_shale_outcrop.JPG
+E10-04-P02  布尔吉斯页岩采石场 — Mark A. Wilson，Public domain，https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg
+E10-04-R03  布尔吉斯动物群复原 — Christian McCall (Prehistorica CM)，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Phyllopod_Bed_Canadaspis_Layer.jpg
+E10-05-F01  莱德利基虫 — Dlyj0604，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Zhejiang_Geological_Museum_20240804_120732.jpg
+E10-05-F02  小油栉虫类 — Dwergenpaartje，CC BY-SA 3.0，https://commons.wikimedia.org/wiki/File:Olenellus_gilbert_rightlight_CRF.jpg
+E10-05-F03  三叶虫复眼 — Tomleetaiwan，Public domain，https://commons.wikimedia.org/wiki/File:Trilobites_Schizochroal_Eye.JPG
+E10-05-F04  三叶虫附肢（软体） — Smith609，CC BY 2.5，https://commons.wikimedia.org/wiki/File:Olenoides_serratus_oblique_with_antennas.jpg
+E10-05-F04  三叶虫附肢（软体） — Chris Woodrich，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Olenoides_serratus_(ROMIP38606),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg
+E10-06-F01  奇虾前附肢化石 — Ghedoghedo，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_part.JPG
+E10-06-F01  奇虾前附肢化石 — Chris Woodrich，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_frontal_appendage_(ROMIP62543),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg
+E10-06-F02  奇虾完整化石 — Chris Woodrich，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_(TMP_2023.003.0003),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg
+E10-06-F03  放射齿类口锥 — James St. John，CC BY 2.0，https://commons.wikimedia.org/wiki/File:Peytoia_nathorsti_Laggania_cambria_oral_cone,_Burgess_Shale.jpg
+E10-06-F04  奇虾复眼 — Gaëtan J.-M. Potin and Allison C. Daley，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Anomalocaris_eye.jpg
+E10-06-R05  奇虾复原 — Qohelet12，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Anomalocaris_ecological.png
+E10-07-F01  赫德虫 — Jean-Bernard Caron, Joseph Moysiuk，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Hurdia_disarticulated_assemblages.jpg
+E10-07-F02  寒武耙虾 — Chris Woodrich，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Cambroraster_falcatus_(ROMIP65080),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg
+E10-07-F03  泰坦巨虾 — Bloopityboop，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Titanokorys_gainesi_ROM.jpg
+E10-07-R04  史坦利虾 — Moysiuk, Joseph; Caron, Jean-Bernard，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Stanleycaris_diagram.png
+E10-08-F01  欧巴宾海蝎化石 — Han Zeng，CC0，https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg
+E10-08-R02  欧巴宾海蝎复原 — Qohelet12，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Opabinia_v2.png
+E10-09-F01  怪诞虫化石 — Michael Brett-Surman，CC0，https://commons.wikimedia.org/wiki/File:NMNH-USNM83935_Hallucigeniasp.jpg
+E10-09-R02  怪诞虫现代复原 — Christian McCall (Prehistorica CM)，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Hallucigenia_sparsa_2025.jpg
+E10-09-D03  怪诞虫早期错误复原 — Philcha (derivative of Hallucigenia.jpg)，CC BY-SA 3.0，https://commons.wikimedia.org/wiki/File:Hallucigenia_orig_reconstr.png
+E10-09-F04  栉毛虫 — Li, Cong; Hou, Xianguang; Liu, Yu; Ma, Xiaoya (2026)，CC BY 4.0，https://commons.wikimedia.org/wiki/File:Collinsium_papillatum_holotype_and_close_ups_Li_etal_2026.png
+E10-10-F01  威瓦亚虫 — Martin R. Smith，CC0，https://commons.wikimedia.org/wiki/File:Wiwaxia_5C.jpg
+E10-10-R02  威瓦亚虫复原 — Martin R. Smith，CC0，https://commons.wikimedia.org/wiki/File:Wiwaxia_corrugata_(mature).png
+E10-10-F03  马雷拉虫 — Jean-Bernard Caron，CC0，https://commons.wikimedia.org/wiki/File:USNM_PAL_57674_Marrella_splendens_Image_01.jpg
+E10-10-F04  郁金香虫 — Lorna J. O’Brien, Jean-Bernard Caron，CC BY-SA 2.5，https://commons.wikimedia.org/wiki/File:Holotype_of_Siphusauctum_gregarium.png
+E10-10-F05  足杯虫 — Han Zeng，CC0，https://commons.wikimedia.org/wiki/File:USNM_PAL_198735_Dinomischus_isolatus.jpg
+E10-11-F01  抚仙湖虫 — Woudloper，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Fuxianhuia_protensa,_Chengjiang_biota.jpg
+E10-11-F02  奥托亚虫 — Wilson44691，Public domain，https://commons.wikimedia.org/wiki/File:OttoiaBurgess.jpg
+E10-11-F03  林乔利虫 — Ghedoghedo，CC BY-SA 3.0，https://commons.wikimedia.org/wiki/File:Leanchoilia_superlata_34243.JPG
+E10-11-F03  林乔利虫 — Han Zeng，CC0，https://commons.wikimedia.org/wiki/File:USNM_PAL_83943b_Leanchoilia_superlata.jpg
+E10-11-F04  伊尔东钵 — James St. John，CC BY 2.0，https://commons.wikimedia.org/wiki/File:Eldonia_ludwigi,_Burgess_Shale.jpg
+E10-11-F06  内克虾 — Martin R. Smith，CC0，https://commons.wikimedia.org/wiki/File:Nectocaris_pteryx_(ROM_60079).jpg
+E10-12-F01  皮卡虫 — Chip Clark，CC0，https://commons.wikimedia.org/wiki/File:USNM_PAL_57628_Pikaia_gracilens.jpg
+E10-12-F02  海口鱼 — Kcx36，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:%E8%80%B3%E6%9D%90%E6%9D%91%E6%B5%B7%E5%8F%A3%E9%B1%BC_Haikouichthys_ercaicunensis-%E6%97%A9%E5%AF%92%E6%AD%A6%E4%B8%96_EarlyCambrian-%E6%BE%84%E6%B1%9F%E7%94%9F%E7%89%A9%E7%BE%A4_Chengjiang_Biota-%E6%BE%84%E6%B1%9F%E5%8C%96%E7%9F%B3%E5%9C%B0%E4%B8%96%E7%95%8C%E8%87%AA%E7%84%B6%E9%81%97%E4%BA%A7%E5%8D%9A%E7%89%A9%E9%A6%86_2025-08-09.jpg
+E10-12-R03  昆明鱼类复原 — Makergreen，CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Haikouichthys-ercaicunensis-restoration.jpg
+E10-13-F01  花垣生物群化石 — Jiaxin Ma, Stephen Pates, Yu Wu, Weiliang Lin, Cong Liu, Yuheng Wu, Mingjing Zhang, Dongjing Fu，CC BY 4.0，https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2023.1174564/full
+E10-13-F01  花垣生物群化石 — Jiaxin Ma, Stephen Pates, Yu Wu, Weiliang Lin, Cong Liu, Yuheng Wu, Mingjing Zhang, Dongjing Fu，CC BY 4.0，https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2023.1174564/full
