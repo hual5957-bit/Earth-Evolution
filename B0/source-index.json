@@ -1,0 +1,332 @@
+{
+  "batch": "B0",
+  "status": "SOURCE_CANDIDATES_ONLY_NOT_APPROVED",
+  "required_ids": 43,
+  "must": 23,
+  "approved": 0,
+  "notes": "No image binaries downloaded: current execution environment cannot reach external file servers. All candidates require original license, dimensions and scientific visual review. 05-F03 is Devonian, not Cambrian; 04-R03 museum display rights need confirmation; 09-D03 deliberately obsolete reconstruction. Some candidates are undersized. No AI images. Do not use this index as manifest.csv.",
+  "missing": [
+    "E10-09-F04",
+    "E10-11-F05",
+    "E10-13-F01"
+  ],
+  "candidates": [
+    {
+      "id": "E10-01-M01",
+      "title": "Mollweide Paleographic Map of Earth, 510 Ma.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth%2C_510_Ma.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-01-P02",
+      "title": "Beacon Valley.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beacon_Valley.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-02-F01",
+      "title": "Treptichnus pedum.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Treptichnus_pedum.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-03-F01",
+      "title": "Liaoning Palaeontological Museum 20250103 142427.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Liaoning_Palaeontological_Museum_20250103_142427.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-03-F02",
+      "title": "Archeocyathids.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Archeocyathids.JPG",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-03-F03",
+      "title": "Halkieria.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Halkieria.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-04-P01",
+      "title": "MaoTianShan in Chengjiang, Yunnan, China.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MaoTianShan_in_Chengjiang%2C_Yunnan%2C_China.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-04-P02",
+      "title": "WalcottQuarry080509.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-04-R03",
+      "title": "Diorama of the Burgess Shale Biota (Middle Cambrian) - Canadaspis, sponges, algae, Marrella.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Diorama_of_the_Burgess_Shale_Biota_(Middle_Cambrian)_-_Canadaspis%2C_sponges%2C_algae%2C_Marrella.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-05-F01",
+      "title": "Redlichia sp.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Redlichia_sp.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-05-F02",
+      "title": "Olenellus gilbert rightlight CRF.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Olenellus_gilbert_rightlight_CRF.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-05-F03",
+      "title": "Trilobites Schizochroal Eye.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Trilobites_Schizochroal_Eye.JPG",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-05-F04",
+      "title": "Olenoides serratus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Olenoides_serratus.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-F01",
+      "title": "Anomalocaris canadensis part.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_part.JPG",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-F01",
+      "title": "Rspb20230638f01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rspb20230638f01.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-F02",
+      "title": "Anomalocaris canadensis ROM 51214.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_ROM_51214.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-F03",
+      "title": "Peytoia nathorsti Laggania cambria oral cone, Burgess Shale.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Peytoia_nathorsti_Laggania_cambria_oral_cone%2C_Burgess_Shale.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-F04",
+      "title": "Anomalocaris and Echidnacaris eyes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anomalocaris_and_Echidnacaris_eyes.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-R05",
+      "title": "Anomalocaris ecological.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Anomalocaris_ecological.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-06-R05",
+      "title": "20191203 Anomalocaris canadensis.png",
+      "source": "https://commons.wikimedia.org/wiki/File:20191203_Anomalocaris_canadensis.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-07-F01",
+      "title": "Radiodont cephalic structures.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Radiodont_cephalic_structures.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-07-F02",
+      "title": "Cambroraster falcatus (ROMIP65080), Royal Tyrrell Museum, Drumheller, Alberta, 2025-07-13.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cambroraster_falcatus_(ROMIP65080)%2C_Royal_Tyrrell_Museum%2C_Drumheller%2C_Alberta%2C_2025-07-13.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-07-F03",
+      "title": "Titanokorys gainesi holotype ROMIP 65415.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Titanokorys_gainesi_holotype_ROMIP_65415.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-07-R04",
+      "title": "20220716 Stanleycaris hirpex.png",
+      "source": "https://commons.wikimedia.org/wiki/File:20220716_Stanleycaris_hirpex.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-08-F01",
+      "title": "USNM PAL 57683 Opabinia regalis Image 3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-08-F01",
+      "title": "Opabinia smithsonian.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Opabinia_smithsonian.JPG",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-08-R02",
+      "title": "Opabinia v2.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Opabinia_v2.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-09-F01",
+      "title": "NMNH-USNM83935 Hallucigeniasp.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:NMNH-USNM83935_Hallucigeniasp.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-09-R02",
+      "title": "Hallucigenia sparsa 2025.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hallucigenia_sparsa_2025.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-09-R02",
+      "title": "20210830 Hallucigenia sparsa diagrammatic reconstruction.png",
+      "source": "https://commons.wikimedia.org/wiki/File:20210830_Hallucigenia_sparsa_diagrammatic_reconstruction.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-09-D03",
+      "title": "Hallucigenia orig reconstr.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Hallucigenia_orig_reconstr.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-F01",
+      "title": "Wiwaxia fossil.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wiwaxia_fossil.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-R02",
+      "title": "Wiwaxia corrugata (mature).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Wiwaxia_corrugata_(mature).png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-F03",
+      "title": "Marella.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Marella.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-F03",
+      "title": "Marrella splendens 20221227.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marrella_splendens_20221227.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-F04",
+      "title": "Holotype of Siphusauctum gregarium.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Holotype_of_Siphusauctum_gregarium.png",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-10-F05",
+      "title": "USNM PAL 198735 Dinomischus isolatus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:USNM_PAL_198735_Dinomischus_isolatus.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F01",
+      "title": "Fuxianhuia protensa, Chengjiang biota.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuxianhuia_protensa%2C_Chengjiang_biota.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F02",
+      "title": "OttoiaBurgess.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:OttoiaBurgess.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F02",
+      "title": "Ottoia prolifica NMNH 57622.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ottoia_prolifica_NMNH_57622.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F03",
+      "title": "Leanchoilia superlata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Leanchoilia_superlata.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F04",
+      "title": "Eldonia ludwigi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Eldonia_ludwigi.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-11-F06",
+      "title": "Nectocaris pteryx (ROM 60079).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nectocaris_pteryx_(ROM_60079).jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-12-F01",
+      "title": "Pikaia - fossil.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pikaia_-_fossil.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-12-F02",
+      "title": "20251216 Haikouichthys ercaicunencis in the Chengjiang Fossil Site World Natural Heritage Museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:20251216_Haikouichthys_ercaicunencis_in_the_Chengjiang_Fossil_Site_World_Natural_Heritage_Museum.jpg",
+      "status": "pending_review"
+    },
+    {
+      "id": "E10-12-R03",
+      "title": "Haikouichthys 3d.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Haikouichthys_3d.png",
+      "status": "pending_review"
+    }
+  ],
+  "data": [
+    {
+      "id": "D01",
+      "file": "Scotese_Wright_2018_Maps_1-88_6minX6min_PaleoDEMS_nc.zip",
+      "source": "https://zenodo.org/records/5460860",
+      "url": "https://zenodo.org/records/5460860/files/Scotese_Wright_2018_Maps_1-88_6minX6min_PaleoDEMS_nc.zip?download=1",
+      "md5": "89eb50d8645707ab221b023078535bda",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "D01",
+      "file": "PaleoDEMS_long_lat_elev_csv_v2.zip",
+      "source": "https://zenodo.org/records/5460860",
+      "url": "https://zenodo.org/records/5460860/files/PaleoDEMS_long_lat_elev_csv_v2.zip?download=1",
+      "md5": "17b8c13425c71b17f87a540178d45d9c",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "D02",
+      "file": "Merdith_etal_2021_ESR_v1.2.4.zip",
+      "source": "https://zenodo.org/records/13635864",
+      "url": "https://zenodo.org/records/13635864/files/Merdith_etal_2021_ESR_v1.2.4.zip?download=1",
+      "md5": "181ab32d1d235a923ee343568731e64a",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "D12",
+      "file": "ChronostratChart2026-06.pdf",
+      "source": "https://stratigraphy.org/supplementary",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+      "license": "redistribution not verified"
+    },
+    {
+      "id": "D12",
+      "file": "chart.ttl",
+      "source": "https://github.com/i-c-stratigraphy/chart/blob/main/chart.ttl",
+      "url": "https://raw.githubusercontent.com/i-c-stratigraphy/chart/main/chart.ttl",
+      "license": "not verified",
+      "note": "main is mutable; verify version and colors"
+    }
+  ]
+}
